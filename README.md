@@ -1,2 +1,7 @@
-# iot-air-quality-monitoring-system
-An IoT-based real-time air quality monitoring system using ESP32, MQ135 and DHT11 sensors. It monitors air quality, temperature and humidity and displays live sensor readings, historical data and alerts through a React dashboard.
+# Backend
+
+Node.js + Express API for receiving ESP32 sensor readings and storing them in MongoDB.
+
+Planned routes are documented in `../docs/api-documentation.md`.
+
+Create the server, models, controllers, validation and routes here. Add a `package.json` with real scripts and dependencies when implementation begins. Keep secrets in `.env`, never in source control.
